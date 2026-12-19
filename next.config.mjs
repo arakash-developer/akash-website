@@ -7,7 +7,9 @@ const nextConfig = {
   basePath,
   images: { unoptimized: true },
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
-  trailingSlash: true
+  // false, not the (now-default) true: a trailing-slash redirect on /api/connect would
+  // silently drop the PC's plain POST (it doesn't follow redirects).
+  trailingSlash: false
 };
 
 export default nextConfig;
