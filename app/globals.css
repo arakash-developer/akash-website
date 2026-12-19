@@ -1,4 +1,4 @@
-/* Revnar color guide
+/* Akash brand guide (colors)
    Primary:   Rev-Orange #F46721 · Light Orange #F28D3B · Faded Yellow #F7C34D
    Secondary: White #FFFFFF · Light Grey #E7EBEE · Grey #7F8286 · Dark Grey #484D51 · Black #121212
    Orange scale: main #F46721 · tint01 #FCA78D · tint02 #F9F1ED · tone01 #F28761 · tone02 #D34624
@@ -56,7 +56,7 @@
 html { scroll-behavior: smooth }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 16px/1.6 var(--font-figtree), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font: 16px/1.6 var(--font-albert), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit }

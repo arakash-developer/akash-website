@@ -34,7 +34,7 @@ export default function Home() {
     <>
       <header>
         <div className="wrap">
-          <a className="brand" href="#"><img src={asset('/assets/icon.png')} alt="" />Akash</a>
+          <a className="brand" href="#"><img src={asset('/assets/logo.svg')} alt="" />Akash</a>
           <nav>
             <a href="#features">Features</a>
             <a href="#download">Download</a>
@@ -48,7 +48,7 @@ export default function Home() {
       <main>
         <div className="hero">
           <div className="wrap">
-            <img className="logo" src={asset('/assets/icon.png')} alt="Akash logo" />
+            <img className="logo" src={asset('/assets/logo.svg')} alt="Akash logo" />
             <h1>YouTube TV on your PC.<br /><span>Your phone is the remote.</span></h1>
             <p className="lead">
               Akash turns any Windows PC into a big-screen TV. Start it, cast to it and control it from your phone, then move clipboard, files, sound and screens between the two.

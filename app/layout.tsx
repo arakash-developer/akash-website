@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from 'next';
-import { Figtree } from 'next/font/google';
+import { Albert_Sans } from 'next/font/google';
 import { asset } from '@/lib/releases';
 import './globals.css';
 
-// Geometric sans that matches the Revnar guide's type
-const figtree = Figtree({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], variable: '--font-figtree' });
+// Brand font from the Akash guide
+const albert = Albert_Sans({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700', '800'], variable: '--font-albert' });
 
 export const metadata: Metadata = {
   title: 'Akash: YouTube TV on your PC, controlled from your phone',
@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={figtree.variable}>
+    <html lang="en" className={albert.variable}>
       <body>{children}</body>
     </html>
   );
