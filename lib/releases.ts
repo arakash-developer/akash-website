@@ -1,8 +1,8 @@
 // Finds the newest Akash downloads in the GitHub releases (runs in the browser,
 // so the buttons always point at the latest version without rebuilding the site).
 
-export const RELEASES_PAGE = 'https://github.com/arakash-developer/akashtv-app-host/releases';
-const API = 'https://api.github.com/repos/arakash-developer/akashtv-app-host/releases?per_page=30';
+export const RELEASES_PAGE = 'https://github.com/arakash-developer/akash-app-host/releases';
+const API = 'https://api.github.com/repos/arakash-developer/akash-app-host/releases?per_page=30';
 
 export type Download = { version: string; url: string; size: number };
 export type Downloads = { windows: Download | null; android: Download | null };
